@@ -1,1 +1,0 @@
-# [Ideas](https://github.com/TimGreiff/Loyalty/wiki/Ideas)
