@@ -1,1 +1,1 @@
-# [Ideas:](https://github.com/TimGreiff/Loyalty/wiki/Ideas)
+# [Ideas](https://github.com/TimGreiff/Loyalty/wiki/Ideas)
